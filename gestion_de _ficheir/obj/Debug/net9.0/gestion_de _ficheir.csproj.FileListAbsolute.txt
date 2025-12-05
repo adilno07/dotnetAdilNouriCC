@@ -1,0 +1,28 @@
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.exe
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.deps.json
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.runtimeconfig.json
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.pdb
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.AssemblyInfoInputs.cache
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.AssemblyInfo.cs
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.csproj.CoreCompileInputs.cache
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\refint\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.pdb
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.genruntimeconfig.cache
+C:\Users\HP\RiderProjects\gestion_de _ficheir\gestion_de _ficheir\obj\Debug\net9.0\ref\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.exe
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.deps.json
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.runtimeconfig.json
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\bin\Debug\net9.0\gestion_de _ficheir.pdb
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.AssemblyInfoInputs.cache
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.AssemblyInfo.cs
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.csproj.CoreCompileInputs.cache
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\refint\gestion_de _ficheir.dll
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.pdb
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\gestion_de _ficheir.genruntimeconfig.cache
+C:\Users\HP\RiderProjects\cc\gestion_de _ficheir\obj\Debug\net9.0\ref\gestion_de _ficheir.dll
